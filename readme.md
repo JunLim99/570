@@ -52,15 +52,21 @@ analyze how activation functions interact with Batch Normalization.
 
 ## Code Attribution
 
-- **Lines 1–8** (imports and seed): standard PyTorch boilerplate.
-- **Lines 14–44** (`MLP` class): original implementation. Architecture design
+* Lines 1–8 (imports and seed): standard PyTorch boilerplate.
+* Lines 14–44 (`MLP` class): original implementation. Architecture design
   (linear → BN → activation blocks) is inspired by the model description in
   Ioffe & Szegedy (2015), Section 4.1, but all code is written from scratch.
-- **Lines 51-71** (`run_epoch`): original implementation of a standard
+* Lines 51–71 (`run_epoch`): original implementation of a standard
   train/eval loop using PyTorch primitives.
-- **Lines 74–88** (`train_model`): original implementation.
-- **Lines 95–160** (`experiment_lr_sweep`): original implementation.
-- **Lines 167–211** (`experiment_activation`): original implementation.
-- **Lines 218–243** (`main`): original implementation.
+* Lines 74–88 (`train_model`): original implementation.
+* Lines 95–160 (`experiment_lr_sweep`): original implementation. This
+  experiment was drafted with Claude (Anthropic) assistance after Checkpoint 2.
+  Code structure, formatting, and logic were reviewed, verified for
+  correctness, and tested by the author.
+* Lines 167–211 (`experiment_activation`): original implementation. This
+  experiment was drafted with Claude (Anthropic) assistance after Checkpoint 2.
+  Code structure, formatting, and logic were reviewed, verified for
+  correctness, and tested by the author.
+* Lines 218–243 (`main`): original implementation.
 
 No external code was copied or adapted from other repositories.
